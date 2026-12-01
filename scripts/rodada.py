@@ -53,10 +53,17 @@ def atualiza_lista_rodadas(data):
     if m.group(1) == data:
         print(f"RODADAS já tem a rodada de {data}; lista mantida.")
         return
-    sha, quando = git("log", "-1", "--format=%h %cs", "--grep=^Atualiza dados:").split()
-    if datetime.strptime(quando, "%Y-%m-%d").strftime("%d/%m/%Y") != m.group(1):
-        sys.exit(f"serie_rodadas.py: a entrada HEAD+ ({m.group(1)}) não corresponde ao último commit de rodada "
-                 f"({sha}, {quando}). Corrigir RODADAS à mão.")
+    # A rodada aberta como HEAD+ precisa ter sido publicada: o último commit de rodada tem de ser posterior à
+    # rodada fixada antes dela. (Não se compara a data do commit com a data da coleta, porque uma rodada pode
+    # ser publicada dias depois de coletada.)
+    sha = git("log", "-1", "--format=%h", "--grep=^Atualiza dados:")
+    fixas = re.findall(r'    \("([0-9a-f]{7,40})", "\d\d/\d\d/\d{4}"', txt)
+    anterior = fixas[-1] if fixas else None
+    publicada = anterior and not sha.startswith(anterior) and subprocess.run(
+        ["git", "merge-base", "--is-ancestor", anterior, sha], cwd=RAIZ).returncode == 0
+    if anterior and not publicada:
+        sys.exit(f"serie_rodadas.py: a rodada de {m.group(1)} (HEAD+) não tem commit de rodada posterior a "
+                 f"{anterior}. Corrigir RODADAS à mão.")
     fixa = f'    ("{sha}", "{m.group(1)}", "{m.group(2)}"),\n'
     nova = f'    ("HEAD+", "{data}", ""),\n'
     SERIE.write_text(txt[:m.start()] + fixa + nova + txt[m.end():], encoding="utf-8")
