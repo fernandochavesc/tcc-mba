@@ -150,5 +150,21 @@
  "Rua Bambina 114, Botafogo, Rio de Janeiro, RJ": [
   -22.946949,
   -43.185937
- ]
+ ],
+ "anuncio|estruturada|Rua Muniz Barreto|525|BOTAFOGO": {
+  "latlng": [
+   -22.946526,
+   -43.183919
+  ],
+  "bairro": "BOTAFOGO",
+  "classe": "building"
+ },
+ "anuncio|estruturada|Rua Barata Ribeiro|54|COPACABANA": {
+  "latlng": [
+   -22.962843,
+   -43.177331
+  ],
+  "bairro": "COPACABANA",
+  "classe": "building"
+ }
 }

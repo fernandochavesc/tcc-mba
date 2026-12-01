@@ -3,6 +3,36 @@
  "gerado_em": "",
  "lotes": [
   {
+   "id": "FABIANOAYUPP-2476",
+   "titulo": "BOTAFOGO - APARTAMENTO NA RUA MUNIZ BARRETO N° 525 COM 169 M², 3 QUARTOS,3 BANHEIROS",
+   "endereco": "Rua Muniz Barreto 525, Apartamento nº 301.",
+   "bairro": "BOTAFOGO",
+   "quartos": 3,
+   "avaliacao": 1100000.0,
+   "valor_minimo": null,
+   "rodadas": [
+    {
+     "n": 1,
+     "data": "10/12/2026",
+     "hora": "12:00",
+     "lance_minimo": 1100000.0
+    }
+   ],
+   "modalidade": "Leilão Judicial",
+   "status_leilao": "Aberto para lances",
+   "leiloeiro": "Fabiano Ayupp Magalhães",
+   "link": "https://www.fabianoayuppleiloeiro.com.br/oferta/leilao/imoveis/apartamentos/944/id-2476/botafogo-apartamento-na-rua-muniz-barreto-n-525-com-169-m-3-quartos-3-banheiros",
+   "edital_url": "https://static.suporteleiloes.com.br/fabianoayuppleiloeirocombr/bens/2411/arquivos/sl-bem-2411-6aea095034849-6aea095035ef4.pdf",
+   "foto": null,
+   "tipo": "Apartamento",
+   "dados_fonte": "título do anúncio",
+   "latlng": [
+    -22.946526,
+    -43.183919
+   ],
+   "geo_precisao": "número"
+  },
+  {
    "id": "HIDIRLENEDUS-VL222997",
    "titulo": "Apartamento Duplex c/ aprox. 160m² - Rio de Janeiro/RJ",
    "endereco": "Rua República do Peru, nº 72, apto 1207, Copacabana/RJ",
@@ -117,80 +147,40 @@
    "geo_precisao": "conferida"
   },
   {
-   "id": "RODRIGOLOPES-3774",
-   "titulo": "Apartamento em Botafogo",
-   "endereco": "Rua Muniz Barreto, nº 330 - Apto 401",
-   "bairro": "BOTAFOGO",
+   "id": "RODRIGOLOPES-3790",
+   "titulo": "Apartamento em Copacabana",
+   "endereco": "Rua Barata Ribeiro, nº 54 - Apto 301",
+   "bairro": "COPACABANA",
    "quartos": null,
-   "avaliacao": 1137921.35,
-   "valor_minimo": 1137921.35,
+   "avaliacao": 1150000.0,
+   "valor_minimo": 1150000.0,
    "rodadas": [
     {
      "n": 1,
-     "data": "23/11/2026",
-     "hora": "12:00",
-     "lance_minimo": 1137921.35
+     "data": "01/12/2026",
+     "hora": "12:10",
+     "lance_minimo": 1150000.0
     },
     {
      "n": 2,
-     "data": "25/11/2026",
-     "hora": "12:00",
-     "lance_minimo": 569000.0
+     "data": "03/12/2026",
+     "hora": "12:10",
+     "lance_minimo": 575000.0
     }
    ],
    "modalidade": "Leilão Judicial",
    "status_leilao": "Aberto para lances",
    "leiloeiro": "Rodrigo Lopes Portella",
-   "link": "https://www.portellaleiloes.com.br/oferta/leilao/imoveis/apartamentos/1384/id-3774/apartamento-em-botafogo",
-   "edital_url": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3773/arquivos/sl-bem-3773-6ace4cbbcb7fd-6ace4cbbd67fe.pdf",
-   "foto": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3773/arquivos/sl-bem-3773-6ace4c749d305-6ace4c74a11ce.jpg",
+   "link": "https://www.portellaleiloes.com.br/oferta/leilao/imoveis/apartamentos/1400/id-3790/apartamento-em-copacabana",
+   "edital_url": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3789/arquivos/sl-bem-3789-6aeb75377f581-6aeb75377fbc1.pdf",
+   "foto": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3789/arquivos/sl-bem-3789-6aeb74f020529-6aeb74f0226c4.jpg",
    "tipo": "Apartamento",
-   "area": 83,
-   "endereco_geo": "Rua Muniz Barreto 330, Botafogo, Rio de Janeiro, RJ",
-   "dados_fonte": "extração",
+   "dados_fonte": "título do anúncio",
    "latlng": [
-    -22.94426,
-    -43.183971
+    -22.962843,
+    -43.177331
    ],
-   "geo_precisao": "conferida"
-  },
-  {
-   "id": "RODRIGOLOPES-3784",
-   "titulo": "Apartamento no Flamengo",
-   "endereco": "Praça José de Alencar, nº 05 - Apto 215",
-   "bairro": "FLAMENGO",
-   "quartos": null,
-   "avaliacao": 688747.05,
-   "valor_minimo": 688747.05,
-   "rodadas": [
-    {
-     "n": 1,
-     "data": "15/12/2026",
-     "hora": "12:20",
-     "lance_minimo": 688747.05
-    },
-    {
-     "n": 2,
-     "data": "17/12/2026",
-     "hora": "12:20",
-     "lance_minimo": 345000.0
-    }
-   ],
-   "modalidade": "Leilão Judicial",
-   "status_leilao": "Aberto para lances",
-   "leiloeiro": "Rodrigo Lopes Portella",
-   "link": "https://www.portellaleiloes.com.br/oferta/leilao/imoveis/apartamentos/1394/id-3784/apartamento-no-flamengo",
-   "edital_url": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3783/arquivos/sl-bem-3783-6ae0c049d8ffd-6ae0c049d963f.pdf",
-   "foto": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3783/arquivos/sl-bem-3783-6ae0c1b9e2216-6ae0c1b9e5461.jpg",
-   "tipo": "Apartamento",
-   "area": 72,
-   "endereco_geo": "Praça José de Alencar 5, Flamengo, Rio de Janeiro, RJ",
-   "dados_fonte": "extração",
-   "latlng": [
-    -22.932715,
-    -43.177445
-   ],
-   "geo_precisao": "conferida"
+   "geo_precisao": "número"
   },
   {
    "id": "RODRIGOLOPES-3590",
@@ -309,7 +299,7 @@
   },
   {
    "id": "RODRIGODASIL-586",
-   "titulo": "COBERTURA BOTAFOGO",
+   "titulo": "COBERTURA BOTAFOGO 822m2",
    "endereco": "Apartamento 1101 (cobertura), situado na Praia de Botafogo, nº 198, Botafogo, Rio de Janeiro/RJ, do edifício Corcovado e terraço de cobertura, com direito a um box, e sua correspondente fração de 2/22 do terreno, com 822 m², na freguesia da Lagoa.",
    "bairro": "BOTAFOGO",
    "quartos": null,
@@ -350,8 +340,8 @@
    "rodadas": [
     {
      "n": 1,
-     "data": "23/11/2026",
-     "hora": "14:03",
+     "data": "14/12/2026",
+     "hora": "16:03",
      "lance_minimo": 390000.0
     }
    ],
