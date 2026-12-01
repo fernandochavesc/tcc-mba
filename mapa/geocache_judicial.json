@@ -166,5 +166,29 @@
   ],
   "bairro": "COPACABANA",
   "classe": "building"
+ },
+ "anuncio|estruturada|Rua Francisco Sá|38|COPACABANA": {
+  "latlng": [
+   -22.983523,
+   -43.193059
+  ],
+  "bairro": "COPACABANA",
+  "classe": "highway"
+ },
+ "anuncio|estruturada|Avenida Rui Barbosa|408|FLAMENGO": {
+  "latlng": [
+   -22.911814,
+   -43.074365
+  ],
+  "bairro": "MACEIO",
+  "classe": "highway"
+ },
+ "anuncio|livre|Avenida Rui Barbosa|408|FLAMENGO": {
+  "latlng": [
+   -22.938438,
+   -43.172417
+  ],
+  "bairro": "FLAMENGO",
+  "classe": "highway"
  }
 }

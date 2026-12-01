@@ -33,127 +33,13 @@
    "geo_precisao": "número"
   },
   {
-   "id": "HIDIRLENEDUS-VL222997",
-   "titulo": "Apartamento Duplex c/ aprox. 160m² - Rio de Janeiro/RJ",
-   "endereco": "Rua República do Peru, nº 72, apto 1207, Copacabana/RJ",
-   "bairro": "COPACABANA",
-   "quartos": 3,
-   "avaliacao": 1600000.0,
-   "valor_minimo": 1600000.0,
-   "rodadas": [
-    {
-     "n": 1,
-     "data": "23/11/2026",
-     "hora": "11:00",
-     "lance_minimo": 1600000.0
-    },
-    {
-     "n": 2,
-     "data": "30/11/2026",
-     "hora": "11:00",
-     "lance_minimo": 1333360.0
-    }
-   ],
-   "modalidade": "Leilão Judicial",
-   "status_leilao": "Aberto para Lance",
-   "leiloeiro": "Hidirlene Duszeiko",
-   "link": "https://www.hdleiloes.com.br/lote/222997",
-   "edital_url": "https://s3-sa-east-1.amazonaws.com/906de634c48fb7d34136160b4c353ae4/public/anexo/4497321791634684.pdf",
-   "foto": null,
-   "tipo": "Apartamento",
-   "area": 160,
-   "endereco_geo": "Rua República do Peru 72, Copacabana, Rio de Janeiro, RJ",
-   "dados_fonte": "extração",
-   "latlng": [
-    -22.965299,
-    -43.183804
-   ],
-   "geo_precisao": "conferida"
-  },
-  {
-   "id": "RODRIGOLOPES-3617",
-   "titulo": "Apartamento em Copacabana",
-   "endereco": "Avenida Atlântica, nº 2172 - Apto 701",
-   "bairro": "COPACABANA",
-   "quartos": null,
-   "avaliacao": 11517487.47,
-   "valor_minimo": 11517487.47,
-   "rodadas": [
-    {
-     "n": 1,
-     "data": "30/11/2026",
-     "hora": "12:20",
-     "lance_minimo": 11517487.47
-    },
-    {
-     "n": 2,
-     "data": "02/12/2026",
-     "hora": "12:20",
-     "lance_minimo": 6911000.0
-    }
-   ],
-   "modalidade": "Leilão Judicial",
-   "status_leilao": "Aberto para lances",
-   "leiloeiro": "Rodrigo Lopes Portella",
-   "link": "https://www.portellaleiloes.com.br/oferta/leilao/imoveis/apartamentos/1227/id-3617/apartamento-em-copacabana",
-   "edital_url": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3616/arquivos/sl-bem-3616-6adf83b659b81-6adf83b65a2f0.pdf",
-   "foto": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3616/arquivos/sl-bem-3616-6a4671e6c5214-6a4671e6c6eb8.jpg",
-   "tipo": "Apartamento",
-   "area": 500,
-   "endereco_geo": "Avenida Atlântica 2172, Copacabana, Rio de Janeiro, RJ",
-   "dados_fonte": "extração",
-   "latlng": [
-    -22.976851,
-    -43.188144
-   ],
-   "geo_precisao": "conferida"
-  },
-  {
-   "id": "RODRIGOLOPES-3759",
-   "titulo": "Apartamento em Botafogo",
-   "endereco": "Praia de Botafogo, nº 356 - Apto 258",
-   "bairro": "BOTAFOGO",
-   "quartos": 1,
-   "avaliacao": 344559.23,
-   "valor_minimo": 344559.23,
-   "rodadas": [
-    {
-     "n": 1,
-     "data": "16/11/2026",
-     "hora": "12:10",
-     "lance_minimo": 344559.23
-    },
-    {
-     "n": 2,
-     "data": "18/11/2026",
-     "hora": "12:10",
-     "lance_minimo": 173000.0
-    }
-   ],
-   "modalidade": "Leilão Judicial",
-   "status_leilao": "Aberto para lances",
-   "leiloeiro": "Rodrigo Lopes Portella",
-   "link": "https://www.portellaleiloes.com.br/oferta/leilao/imoveis/apartamentos/1369/id-3759/apartamento-em-botafogo",
-   "edital_url": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3758/arquivos/sl-bem-3758-6abc07f58181d-6abc07f581fa5.pdf",
-   "foto": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3758/arquivos/sl-bem-3758-6abc07a5a9784-6abc07a5aa49a.jpg",
-   "tipo": "Apartamento",
-   "area": 21,
-   "endereco_geo": "Praia de Botafogo 356, Botafogo, Rio de Janeiro, RJ",
-   "dados_fonte": "extração",
-   "latlng": [
-    -22.94642,
-    -43.183198
-   ],
-   "geo_precisao": "conferida"
-  },
-  {
    "id": "RODRIGOLOPES-3790",
    "titulo": "Apartamento em Copacabana",
    "endereco": "Rua Barata Ribeiro, nº 54 - Apto 301",
    "bairro": "COPACABANA",
    "quartos": null,
    "avaliacao": 1150000.0,
-   "valor_minimo": 1150000.0,
+   "valor_minimo": 575000.0,
    "rodadas": [
     {
      "n": 1,
@@ -183,13 +69,49 @@
    "geo_precisao": "número"
   },
   {
+   "id": "RODRIGOLOPES-3808",
+   "titulo": "Apartamento em Copacabana",
+   "endereco": "Rua Francisco Sá, nº 38 - Apto 205",
+   "bairro": "COPACABANA",
+   "quartos": null,
+   "avaliacao": 900000.0,
+   "valor_minimo": 900000.0,
+   "rodadas": [
+    {
+     "n": 1,
+     "data": "14/12/2026",
+     "hora": "13:00",
+     "lance_minimo": 900000.0
+    },
+    {
+     "n": 2,
+     "data": "16/12/2026",
+     "hora": "13:00",
+     "lance_minimo": 450000.0
+    }
+   ],
+   "modalidade": "Leilão Judicial",
+   "status_leilao": "Aberto para lances",
+   "leiloeiro": "Rodrigo Lopes Portella",
+   "link": "https://www.portellaleiloes.com.br/oferta/leilao/imoveis/apartamentos/1418/id-3808/apartamento-em-copacabana",
+   "edital_url": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3807/arquivos/sl-bem-3807-6afb355461915-6afb3554638bc.pdf",
+   "foto": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3807/arquivos/sl-bem-3807-6afb3515a1c83-6afb3515a89b0.jpg",
+   "tipo": "Apartamento",
+   "dados_fonte": "título do anúncio",
+   "latlng": [
+    -22.983523,
+    -43.193059
+   ],
+   "geo_precisao": "rua"
+  },
+  {
    "id": "RODRIGOLOPES-3590",
    "titulo": "Casa em Laranjeiras",
    "endereco": "Rua Senador Correia, nº 37",
    "bairro": "LARANJEIRAS",
    "quartos": null,
    "avaliacao": 3016125.36,
-   "valor_minimo": 3016125.36,
+   "valor_minimo": 1509000.0,
    "rodadas": [
     {
      "n": 1,
@@ -231,7 +153,7 @@
    "rodadas": [
     {
      "n": 1,
-     "data": "26/11/2026",
+     "data": "03/12/2026",
      "hora": "16:00",
      "lance_minimo": 6445174.15
     }
@@ -242,12 +164,6 @@
    "link": "https://www.portellaleiloes.com.br/oferta/leilao/imoveis/sala-comercial/1235/id-3625/sala-em-botafogo-2-andares",
    "edital_url": "https://static.suporteleiloes.com.br/leiloesjacombr/bens/2482/arquivos/sl-bem-2482-6a43c3ffe3d19-6a43c3ffe4b8c.pdf",
    "foto": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3624/arquivos/sl-bem-3624-6a4d148192f73-6a4d1481943ab.jpg",
-   "fontes_extras": [
-    {
-     "leiloeiro": "Juliana Sevidanes De Araújo",
-     "link": "https://www.leiloesja.com.br/oferta/venda-direta/imoveis/sala-comercial/142/id-2568/sala-composta-por-dois-andares-medindo-cada-um-420m2-localizada-em-rua-bambina-n%C2%BA-56-botafogo-rio-de-janeiro-rj"
-    }
-   ],
    "tipo": "Sala Comercial",
    "area": 840,
    "endereco_geo": "Rua Bambina 56, Botafogo, Rio de Janeiro, RJ",
@@ -256,44 +172,6 @@
    "latlng": [
     -22.945204,
     -43.185911
-   ],
-   "geo_precisao": "conferida"
-  },
-  {
-   "id": "RODRIGOLOPES-3771",
-   "titulo": "Sala Comercial em Copacabana (Utilização residencial)",
-   "endereco": "Rua Barata Ribeiro, nº 105, sala 801, Copacabana/RJ",
-   "bairro": "COPACABANA",
-   "quartos": null,
-   "avaliacao": 373016.36,
-   "valor_minimo": 370000.0,
-   "rodadas": [
-    {
-     "n": 1,
-     "data": "24/11/2026",
-     "hora": "12:00",
-     "lance_minimo": 370000.0
-    },
-    {
-     "n": 2,
-     "data": "26/11/2026",
-     "hora": "12:00",
-     "lance_minimo": 370000.0
-    }
-   ],
-   "modalidade": "Leilão Judicial",
-   "status_leilao": "Aberto para lances",
-   "leiloeiro": "Rodrigo Lopes Portella",
-   "link": "https://www.portellaleiloes.com.br/oferta/leilao/imoveis/sala-comercial/1381/id-3771/sala-comercial-em-copacabana",
-   "edital_url": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3770/arquivos/sl-bem-3770-6ac6725f9f167-6ac6725f9f8c8.pdf",
-   "foto": "https://static.suporteleiloes.com.br/portellaleiloescombr/bens/3770/arquivos/sl-bem-3770-6ac6721e635d2-6ac6721e65faf.jpg",
-   "tipo": "Sala Comercial",
-   "area": 34,
-   "endereco_geo": "Rua Barata Ribeiro 105, Copacabana, Rio de Janeiro, RJ",
-   "dados_fonte": "extração",
-   "latlng": [
-    -22.964007,
-    -43.17836
    ],
    "geo_precisao": "conferida"
   },
@@ -314,7 +192,7 @@
     }
    ],
    "modalidade": "Leilão Judicial",
-   "status_leilao": "Em breve",
+   "status_leilao": "Aberto para lances",
    "leiloeiro": "Rodrigo Da Silva Costa",
    "link": "https://www.rodrigocostaleiloeiro.com.br/oferta/leilao/imoveis/apartamentos/261/id-586/cobertura-botafogo",
    "edital_url": null,
@@ -330,36 +208,34 @@
    "geo_precisao": "conferida"
   },
   {
-   "id": "RODRIGODASIL-618",
-   "titulo": "APARTAMENTO COPACABANA",
-   "endereco": "Rua Siqueira Campos, nº 143, apto 740, Copacabana/RJ",
-   "bairro": "COPACABANA",
+   "id": "RODRIGODASIL-637",
+   "titulo": "APARTAMENTO FLAMENGO",
+   "endereco": "Domínio útil sobre o Apartamento 201, situado na Av. Rui Barbosa 408, Flamengo, Rio de Janeiro/RJ. Unidade residencial com 246m².",
+   "bairro": "FLAMENGO",
    "quartos": null,
-   "avaliacao": 390000.0,
+   "avaliacao": 2310000.0,
    "valor_minimo": null,
    "rodadas": [
     {
      "n": 1,
      "data": "14/12/2026",
-     "hora": "16:03",
-     "lance_minimo": 390000.0
+     "hora": "12:03",
+     "lance_minimo": 2310000.0
     }
    ],
    "modalidade": "Leilão Judicial",
    "status_leilao": "Em breve",
    "leiloeiro": "Rodrigo Da Silva Costa",
-   "link": "https://www.rodrigocostaleiloeiro.com.br/oferta/leilao/imoveis/apartamentos/295/id-618/apartamento-copacabana",
+   "link": "https://www.rodrigocostaleiloeiro.com.br/oferta/leilao/imoveis/apartamentos/316/id-637/apartamento-flamengo",
    "edital_url": null,
    "foto": null,
    "tipo": "Apartamento",
-   "area": 44,
-   "endereco_geo": "Rua Siqueira Campos 143, Copacabana, Rio de Janeiro, RJ",
-   "dados_fonte": "extração",
+   "dados_fonte": "título do anúncio",
    "latlng": [
-    -22.966667,
-    -43.187584
+    -22.938438,
+    -43.172417
    ],
-   "geo_precisao": "conferida"
+   "geo_precisao": "rua"
   },
   {
    "id": "JONASRYMER-1183",
@@ -420,44 +296,6 @@
    "latlng": [
     -22.985948,
     -43.19236
-   ],
-   "geo_precisao": "conferida"
-  },
-  {
-   "id": "JONASRYMER-1466",
-   "titulo": "Direitos possessórios sobre o imóvel com 134m² localizado na Rua Bambina, nº 114, apto 401, Botafogo",
-   "endereco": "Apartamento 401 situado na Rua Bambina, nº 114, Ed. Bambina Zein, Botafogo/RJ.",
-   "bairro": "BOTAFOGO",
-   "quartos": null,
-   "avaliacao": 1500000.0,
-   "valor_minimo": 1500000.0,
-   "rodadas": [
-    {
-     "n": 1,
-     "data": "23/11/2026",
-     "hora": "12:00",
-     "lance_minimo": 1500000.0
-    },
-    {
-     "n": 2,
-     "data": "26/11/2026",
-     "hora": "12:00",
-     "lance_minimo": 750000.0
-    }
-   ],
-   "modalidade": "Leilão Judicial",
-   "status_leilao": "Aberto para lances",
-   "leiloeiro": "Jonas Rymer",
-   "link": "https://www.rymerleiloes.com.br/oferta/leilao/imoveis/apartamentos/381/id-1466/apartamento-com-134m-em-botafogo",
-   "edital_url": "https://static.suporteleiloes.com.br/rymerleiloescombr/bens/1417/arquivos/sl-bem-1417-6ae3969114c7c-6ae3969115dd4.pdf",
-   "foto": "https://static.suporteleiloes.com.br/rymerleiloescombr/bens/1417/arquivos/sl-bem-1417-6ae39376e8efb-6ae39376eb8e8.jpg",
-   "tipo": "Apartamento",
-   "area": 134,
-   "endereco_geo": "Rua Bambina 114, Botafogo, Rio de Janeiro, RJ",
-   "dados_fonte": "extração",
-   "latlng": [
-    -22.946949,
-    -43.185937
    ],
    "geo_precisao": "conferida"
   },

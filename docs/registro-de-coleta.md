@@ -96,6 +96,7 @@ Observação: as rodadas anteriores a 04/10/2026 subestimam a 2ª praça, porque
 | 13/10/2026 | 3.362 | 1 | 0 | 402 (12%) | 331 (12%) | 830 | 596 (72%) | Santa Cruz (993) |
 | 30/10/2026 | 3.771 | 8 | 2 | 510 (14%) | 705 (21%) | 1.114 | 772 (69%) | Santa Cruz (939) |
 | 13/11/2026 | 3.382 | 9 | 2 | 467 (14%) | 667 (18%) | 278 | 151 (54%) | Santa Cruz (747) |
+| 30/11/2026 | 3.407 | 8 | 2 | 487 (14%) | 663 (20%) | 688 | 495 (72%) | Santa Cruz (758) |
 
 **Tabela 2 – Coleta nos sites dos leiloeiros credenciados (lotes judiciais nos bairros-alvo), por data da coleta**
 
@@ -108,6 +109,7 @@ Observação: as rodadas anteriores a 04/10/2026 subestimam a 2ª praça, porque
 | 14/10/2026 | 32 | 18 | 15 | 4 / 8 / 2 / 1 / 0 | 9 | 8 | 4 de 9 |  |
 | 02/11/2026 | 32 | 17 | 14 | 6 / 6 / 1 / 1 / 0 | 8 | 5 | 4 de 11 | quinta rodada; registro de coleta iniciado |
 | 16/11/2026 | 32 | 17 | 14 | 6 / 7 / 0 / 1 / 0 | 7 | 4 | 5 de 11 |  |
+| 01/12/2026 | 32 | 12 | 10 | 4 / 4 / 1 / 1 / 0 | 3 | 3 | 3 de 8 |  |
 
 _Tabelas geradas por `scripts/serie_rodadas.py` a partir do histórico do repositório; não editar à mão._
 <!-- serie:fim -->
@@ -170,6 +172,13 @@ _Tabelas geradas por `scripts/serie_rodadas.py` a partir do histórico do reposi
 - Caixa: lista de 13/11/2026, 3.382 imóveis na capital.
 - Leiloeiros: 85 anúncios analisados nos sites cobertos, 17 nos bairros-alvo, 14 bens após a deduplicação.
 - Anúncios novos ainda sem extração: 2 (FABIANOAYUPP-2476, RODRIGOLOPES-3790). Entram no mapa pelo que o anúncio informa: localização pelo endereço do anúncio, conferida pelo bairro, e tipo e quartos lidos no título; a área fica não informada até a extração pelo protocolo do projeto.
+- Registro gerado por `scripts/rodada.py`; os achados desta rodada ainda não foram redigidos.
+
+### 01/12/2026 – rodada automática (lista da Caixa de 30/11/2026)
+
+- Caixa: lista de 30/11/2026, 3.407 imóveis na capital.
+- Leiloeiros: 75 anúncios analisados nos sites cobertos, 12 nos bairros-alvo, 10 bens após a deduplicação.
+- Anúncios novos ainda sem extração: 4 (FABIANOAYUPP-2476, RODRIGODASIL-637, RODRIGOLOPES-3790, RODRIGOLOPES-3808). Entram no mapa pelo que o anúncio informa: localização pelo endereço do anúncio, conferida pelo bairro, e tipo e quartos lidos no título; a área fica não informada até a extração pelo protocolo do projeto.
 - Registro gerado por `scripts/rodada.py`; os achados desta rodada ainda não foram redigidos.
 
 ## 6. Limitações e correções de instrumento

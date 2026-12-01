@@ -31,7 +31,8 @@ RODADAS = [
     ("0186be2", "04/10/2026", "coletor corrigido: 2ª praça voltou a ser lida"),
     ("9fbd383", "14/10/2026", ""),
     ("8f98759", "02/11/2026", "quinta rodada; registro de coleta iniciado"),
-    ("HEAD+", "16/11/2026", ""),
+    ("2b81e2e", "16/11/2026", ""),
+    ("HEAD+", "01/12/2026", ""),
 ]
 
 ALVO = {"BOTAFOGO", "FLAMENGO", "COPACABANA", "LARANJEIRAS"}
